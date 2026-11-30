@@ -1,0 +1,65 @@
+\documentclass{article}
+\usepackage{hyperref}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[bottom]{footmisc}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{tabularx}
+\usepackage{wrapfig}
+
+% \usepackage{biblatex}
+% \addbibresource{hw3_3.bib}
+
+\graphicspath{ {./assets/} }
+
+\pagestyle{fancy}
+\fancyhf{} % clear existing header/footer entries
+% Place Page X of Y on the right-hand
+% side of the footer
+\fancyfoot[R]{Yang \thepage \hspace{1pt} of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+
+\title{PHYSIOL 578: HW 4.2\footnotetext{U-M GPT was used to help draft and refine the answers.}}
+\author{Jack Yang \\ \href{mailto:yhyunjoo@umich.edu}{yhyunjoo@umich.edu}}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+The mammalian circadian clock coordinates various physiological activities with environmental cues to achieve optimal adaptation. Both animal and human studies over the last decade support a critical role for circadian rhythms in maintaining metabolic homeostasis. Thus, impairment of the circadian rhythm system is believed to contribute to the pathogenesis of metabolic diseases such as obesity, diabetes, and atherosclerosis. However, exactly how circadian disruption leads to metabolic dysfunction remains undefined. As a young Ph.D. student at the University of Michigan, you decide to tackle this question as your thesis project.
+
+\subsubsection*{
+As the first step, you want to know all the components of circadian clock. Please describe the core circadian clock network. Include in your answer all the key circadian proteins and how these proteins interact and regulate each other (0.5 points).
+}
+CLOCK and BMAL1 form a heterodimer that binds E-box DNA sequences, activating genes including Per, Cry, Nr1d1, and clock-output genes such as Dbp.
+PER and CRY proteins accumulate, form complexes, and enter the nucleus. They inhibit CLOCK-BMAL1-driven transcription, including production of their own messenger RNAs.
+PER and CRY are gradually degraded, relieving inhibition of CLOCK-BMAL1. Transcription resumes, beginning another cycle.
+NR1D1 represses Bmal1 transcription. This secondary loop helps stabilize and coordinate the clock.
+Genes such as Dbp translate clock activity into rhythmic gene expression and physiological processes, including metabolism.
+
+\subsubsection*{
+Your PI has asked you to design some experiments to test whether a novel gene called OTUD4 is important for regulating the molecular circadian clock. Some preliminary data found that OTUD4 is part of a protein complex with the key circadian protein BMAL1. Based on what you learned in PHY578, please describe at least three different experiments to test the hypothesis that OTUD4 is a positive regulator of the molecular circadian clock (1.5 points). 
+}
+For each experiment, compare control (OTUD4+) and OTUD4-knockout or knockdown (OTUD4-) conditions. If OTUD4 positively regulates the molecular circadian clock, its loss should weaken or disrupt circadian rhythms.
+\begin{enumerate}
+  \item \textbf{Running wheel behavior testing:}
+  Monitor wheel-running activity in control and OTUD4-deficient mice, first under a light–dark cycle and then in constant darkness to assess endogenous circadian rhythms. Compare the free-running period, rhythm strength, and activity onset. We would expect OTUD4-deficient mice to exhibit weaker, less stable, or disrupted rhythms, supporting a role for OTUD4 in circadian regulation at the organismal level.
+  \item \textbf{Messenger RNA analysis:}
+  Measure BMAL1–CLOCK target genes such as \textit{Per2}, \textit{Cry1}, and \textit{Dbp}. Reduced expression and/or blunted oscillations in OTUD4-deficient cells would support the hypothesis that OTUD4 promotes rhythmic transcription by the molecular clock.
+  \item \textbf{LumiCycle:}
+  Record bioluminescence for several days using LumiCycle and compare period, amplitude, and damping. Lower-amplitude, more rapidly damped, or disrupted oscillations following OTUD4 loss would support its role as a positive regulator of the molecular circadian clock.
+\end{enumerate}
+
+\subsubsection*{
+After several months of hard work, you have generated data supporting the conclusion that OTUD4 is indeed a positive regulator of the molecular circadian clock. Now you want to determine exactly how OTUD4 enhances the molecular clock. You hypothesize that OTUD4 could protect the BMAL1-CLOCK protein-protein interaction during a circadian cycle in the presence of oxidative stress (usually triggered by H2O2). Please design an experiment to test your hypothesis. Make sure you include both positive and negative controls (1 point).
+}
+You could have control and knockout OTUD4 conditions and induce oxidative stress.
+Then you immunoprecipitate BMAL1 and immunoblot for co-precipitated CLOCK.
+You should include untreated wild-type cells as a positive interaction control, nonspecific IgG immunoprecipitation as a negative control.
+If oxidative stress reduces BMAL1–CLOCK association more strongly in OTUD4-knockout cells than in controls,
+this would support the hypothesis that OTUD4 protects the BMAL1–CLOCK complex.
+
+\end{document}

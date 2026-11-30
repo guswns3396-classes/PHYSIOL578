@@ -1,0 +1,59 @@
+\documentclass{article}
+\usepackage{hyperref}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[bottom]{footmisc}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{tabularx}
+\usepackage{wrapfig}
+
+% \usepackage{biblatex}
+% \addbibresource{hw3_3.bib}
+
+\graphicspath{ {./assets/} }
+
+\pagestyle{fancy}
+\fancyhf{} % clear existing header/footer entries
+% Place Page X of Y on the right-hand
+% side of the footer
+\fancyfoot[R]{Yang \thepage \hspace{1pt} of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+
+\title{PHYSIOL 578: HW 4.3\footnotetext{U-M GPT was used to help draft and refine the answers.}}
+\author{Jack Yang \\ \href{mailto:yhyunjoo@umich.edu}{yhyunjoo@umich.edu}}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\section*{Question 1}
+
+\subsection*{The hair cell transduction channel is a fairly non-selective cation channel with a large pore. You have found a new membrane protein, METMP1, that may be a component of the transduction channels along with TMC1/2. A mutation of METMP1 (METMP1$\Delta$C) leads to hearing loss. Briefly describe a patch-clamp electrophysiological experiment that you might perform to lend support to METMP1 as a component of the MET channel.}
+You could perform whole-cell patch-clamp recordings from hair cells expressing either wild-type METMP1 or METMP1$\Delta$C.
+Then you could record the mechanotransduction (MET) currents as a function of force (e.g. perfusion, shear flow, etc).
+You would expect to see greatly reduced electrical activity in the METMP1$\Delta$C condition.
+
+\section*{Question 2}
+
+\subsection*{The loss of KCNQ1/KCNE1 leads to severe defects in cardiomyocytes as well as the cochlea. KCNQ1 knockout results in a dramatic and immediate reduction in K+ concentration in endolymph and the gradual collapse of the endocochlear potential. Give a brief explanation of how KCNQ1-/- leads to these two temporal effects.}
+The immediate reduction in K+ concentration in the endolymph happens because the lack of KCNQ1 channels keep K+ from moving from higher potential marginal cell into lower potential endolymph.
+The EP collapse, however, is more gradual since Na+/K+ ATPase and NKCC still work to keep K+ low in intrastrial space to which the K+ ions from the intermediate cells diffuse through Kir4.1 channels.
+
+\section*{Question 3}
+
+\subsection*{You identify a human mutation in PRESTIN (mPRESTIN) that neutralizes some of the charged residues in transmembrane domains resulting in the following change to the capacitance-voltage curve.}
+
+\includegraphics[width=0.5\linewidth]{figure1.png}
+
+\subsection*{Sketch the OHC length vs voltage curve for OHCs in both cases, PRESTIN and mPRESTIN. Use the graph above for the voltage range of the expected effects. For length, use arbitrary units but make sure the effect on mPRESTIN is scaled properly compared to PRESTIN.}
+
+\includegraphics[width=0.5\linewidth]{figure2.png}
+
+\subsection*{Normal hair cell membrane potential only varies from -60 to -30 mV during loud sound stimulation. What effect do you expect this mutation to have on hearing?}
+
+The mutation likely causes loss of hearing as OHC is not very sensitive (does not change much in length) in the range -60 to -30mV.
+
+\end{document}
